@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Stellar Whisper Dashboard</title>
+  <style>
+    body {
+      background-color: #0b0c10;
+      color: #c5c6c7;
+      font-family: 'Segoe UI', sans-serif;
+      text-align: center;
+      padding: 40px;
+    }
+    h1 {
+      color: #66fcf1;
+    }
+    p {
+      font-size: 1.2rem;
+    }
+    img {
+      border-radius: 12px;
+      margin-top: 30px;
+      width: 80%;
+      max-width: 700px;
+      box-shadow: 0 0 15px #45a29e;
+    }
+  </style>
+</head>
+<body>
+  <h1>🌌 Stellar Whisper Dashboard</h1>
+  <p>Predicted Meteor Activity Index: <strong>{{ score }}</strong></p>
+  <img src="{{ url_for('static', filename='prediction_chart.png') }}" alt="Meteor Activity Prediction Chart">
+</body>
+</html>
